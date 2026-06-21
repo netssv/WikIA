@@ -1,0 +1,26 @@
+[
+    {
+        "name": "ChatGPT - Python Refactoring",
+        "url": "https://chatgpt.com",
+        "example_prompt": "Refactor this Python function for better readability and performance. Keep it under 50 lines and use snake_case.",
+        "description": "Prompts ChatGPT to optimize Python code structure and follow PEP 8 standards.",
+        "votes": 12,
+        "category": "coding"
+    },
+    {
+        "name": "Google Gemini - Multimodal Explainer",
+        "url": "https://gemini.google.com",
+        "example_prompt": "Explain the architecture described in this diagram. Break down the components and data flow step by step.",
+        "description": "Designed for Gemini to analyze and describe architecture diagrams or UI mockups.",
+        "votes": 8,
+        "category": "learning"
+    },
+    {
+        "name": "Claude - Memory Leak Debugger",
+        "url": "https://claude.ai",
+        "example_prompt": "Analyze this Node.js/Python script to identify potential memory leaks or resource consumption issues.",
+        "description": "Directs Claude to perform deep code diagnostics, focusing on memory and resource leaks.",
+        "votes": 15,
+        "category": "coding"
+    }
+]
